@@ -1,53 +1,45 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Design System Colors
+ * Professional Palette Blue 600 Brand
  */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    primary: '#2563EB', // Blue 600
+    primaryForeground: '#FFFFFF',
+
+    background: '#F9FAFB', // Gray 50
+    surface: '#FFFFFF',
+    surfaceHighlight: '#F3F4F6', // Gray 100
+
+    text: '#111827', // Gray 900
+    textSecondary: '#4B5563', // Gray 600
+    textTertiary: '#9CA3AF', // Gray 400
+
+    border: '#E5E7EB', // Gray 200
+    inputBackground: '#FFFFFF',
+
+    success: '#059669', // Emerald 600
+    danger: '#DC2626', // Red 600
+    warning: '#D97706', // Amber 600
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    primary: '#3B82F6', // Blue 500 (Lighter for dark mode)
+    primaryForeground: '#FFFFFF',
+
+    background: '#09090B', // Zinc 950
+    surface: '#18181B', // Zinc 900
+    surfaceHighlight: '#27272A', // Zinc 800
+
+    text: '#FAFAFA', // Zinc 50
+    textSecondary: '#A1A1AA', // Zinc 400
+    textTertiary: '#52525B', // Zinc 600
+
+    border: '#27272A', // Zinc 800
+    inputBackground: '#18181B',
+
+    success: '#10B981', // Emerald 500
+    danger: '#EF4444', // Red 500
+    warning: '#F59E0B', // Amber 500
   },
 };
-
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});

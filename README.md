@@ -1,50 +1,49 @@
-# Welcome to your Expo app 👋
+# Fast Invoice ⚡️
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Fast Invoice** est une application mobile ultra-rapide et intuitive conçue pour les entrepreneurs et freelances qui ont besoin de facturer en quelques secondes, même sans connexion internet.
 
-## Get started
+## 🚀 Fonctionnalités
 
-1. Install dependencies
+- **Rapidité Extrême** : Créez des factures professionnelles en un clin d'œil.
+- **100% Hors Ligne** : Vos données restent sur votre appareil (SQLite). Aucune connexion requise pour travailler.
+- **Génération PDF Pro** : Exportez des documents élégants prêts à être envoyés par email ou WhatsApp.
+- **Gestion Intelligente** : Auto-complétion des clients et produits basée sur votre historique.
+- **Polyvalent** : Gérez les Factures et les Devis (Proforma) avec conversion en un clic.
+- **Design Moderne** : Support complet du mode sombre (Dark Mode) et interface épurée.
+- **International** : Disponible en Français et Anglais.
 
+## 🛠 Stack Technique
+
+- **Framework** : [Expo](https://expo.dev/) (React Native)
+- **Langage** : TypeScript
+- **Navigation** : Expo Router (File-based routing)
+- **Base de Données** : SQLite (via `expo-sqlite`)
+- **Gestion d'État** : [Zustand](https://github.com/pmndrs/zustand)
+- **Formulaires** : React Hook Form
+- **Icons** : Lucide React Native
+- **Traductions** : i18n-js
+
+## 📦 Installation
+
+1. **Cloner le projet** :
+   ```bash
+   git clone <repository-url>
+   cd fast-invoice
+   ```
+
+2. **Installer les dépendances** :
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Lancer l'application** :
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 📱 Captures d'écran
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+*(Ajoutez vos captures d'écran ici après les avoir générées)*
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+Dépendances principales : `expo-router`, `expo-sqlite`, `zustand`, `lucide-react-native`, `expo-print`.

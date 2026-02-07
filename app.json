@@ -4,22 +4,27 @@
     "slug": "fast-invoice",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/fast-invoice-logo.png",
     "scheme": "fastinvoice",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ronald0.fastinvoice"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/fast-invoice-foreground.png",
+        "backgroundImage": "./assets/images/fast-invoice-background.png",
+        "monochromeImage": "./assets/images/fast-invoice-notification.png"
       },
+      "package": "com.ronald0.fastinvoice",
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
+    },
+    "notification": {
+      "icon": "./assets/images/fast-invoice-notification.png",
+      "color": "#2563EB"
     },
     "web": {
       "output": "static",
@@ -30,15 +35,39 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "image": "./assets/images/fast-invoice-splashscreen.png",
+          "resizeMode": "cover",
+          "backgroundColor": "#F9FAFB",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#18181B"
           }
         }
-      ]
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          },
+          "ios": {
+            "deploymentTarget": "15.1",
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-1362466285193910~2835551824",
+          "iosAppId": "ca-app-pub-1362466285193910~6335619611",
+          "userTrackingUsageDescription": "L'identifiant est utilisé pour vous proposer des publicités pertinentes et personnalisées."
+        }
+      ],
+      "expo-sqlite",
+      "expo-localization",
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
       "typedRoutes": true,

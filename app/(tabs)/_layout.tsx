@@ -1,33 +1,42 @@
+import { useTheme } from '@/components/useTheme';
 import { Tabs } from 'expo-router';
-import React from 'react';
-
-import { HapticTab } from '@/components/haptic-tab';
-import { IconSymbol } from '@/components/ui/icon-symbol';
-import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
+import { FileText, User } from 'lucide-react-native';
+import i18n from '../../lib/i18n';
 
 export default function TabLayout() {
-  const colorScheme = useColorScheme();
-
+  const { colors, isDark } = useTheme();
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
-        headerShown: false,
-        tabBarButton: HapticTab,
+        headerShown: true,
+        tabBarActiveTintColor: colors.primary,
+        tabBarInactiveTintColor: colors.textSecondary,
+        tabBarStyle: {
+          borderTopColor: colors.surface,
+          backgroundColor: colors.surface,
+          height: 60,
+          paddingBottom: 8,
+          paddingTop: 8,
+        },
       }}>
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: i18n.t('home.title'),
+          tabBarIcon: ({ color }) => <FileText size={24} color={color} />,
+          tabBarLabel: i18n.t('home.tabDocuments') || 'Documents',
+          headerStyle: { backgroundColor: colors.background },
+          headerTintColor: colors.text,
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="profile"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: i18n.t('settings.title'),
+          tabBarIcon: ({ color }) => <User size={24} color={color} />,
+          tabBarLabel: i18n.t('home.tabProfile') || 'Profil',
+          headerStyle: { backgroundColor: colors.background },
+          headerTintColor: colors.text, // Fallback
         }}
       />
     </Tabs>
